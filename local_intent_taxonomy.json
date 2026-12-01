@@ -1,0 +1,1170 @@
+{
+  "categories": {
+    "file": {
+      "name_en": "File, directory & path"
+    },
+    "registry": {
+      "name_en": "Registry"
+    },
+    "network": {
+      "name_en": "Network communication"
+    },
+    "process": {
+      "name_en": "Process & permissions"
+    },
+    "thread": {
+      "name_en": "Thread, synchronization & IPC"
+    },
+    "memory": {
+      "name_en": "Memory operations"
+    },
+    "crypto": {
+      "name_en": "Crypto, hashing & data transform"
+    },
+    "ui_input": {
+      "name_en": "UI, input & clipboard"
+    },
+    "service": {
+      "name_en": "Service management"
+    },
+    "device": {
+      "name_en": "Device & low-level storage"
+    },
+    "capability": {
+      "name_en": "Module loading & API resolution"
+    },
+    "system": {
+      "name_en": "System environment & runtime"
+    },
+    "resource": {
+      "name_en": "Generic resource management"
+    },
+    "abstention": {
+      "name_en": "Abstention"
+    }
+  },
+  "catalog": [
+    {
+      "ordinal": 1,
+      "label": "Runtime environment initialization",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 2,
+      "label": "Program entry argument retrieval",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 3,
+      "label": "Current module handle retrieval",
+      "category": "capability",
+      "fallback": false
+    },
+    {
+      "ordinal": 4,
+      "label": "Current program path retrieval",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 5,
+      "label": "Dynamic library loading",
+      "category": "capability",
+      "fallback": false
+    },
+    {
+      "ordinal": 6,
+      "label": "API address resolution",
+      "category": "capability",
+      "fallback": false
+    },
+    {
+      "ordinal": 7,
+      "label": "COM environment initialization",
+      "category": "capability",
+      "fallback": false
+    },
+    {
+      "ordinal": 8,
+      "label": "Resource object loading",
+      "category": "capability",
+      "fallback": false
+    },
+    {
+      "ordinal": 9,
+      "label": "Error mode configuration",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 10,
+      "label": "Error status query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 11,
+      "label": "Exception handler registration",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 12,
+      "label": "Standard handle query",
+      "category": "resource",
+      "fallback": false
+    },
+    {
+      "ordinal": 13,
+      "label": "File type query",
+      "category": "resource",
+      "fallback": false
+    },
+    {
+      "ordinal": 14,
+      "label": "Code page information query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 15,
+      "label": "Processor feature query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 16,
+      "label": "Fiber-local storage value query",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 17,
+      "label": "Process ID query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 18,
+      "label": "Thread ID query",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 19,
+      "label": "System time query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 20,
+      "label": "Performance counter query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 21,
+      "label": "Process affinity query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 22,
+      "label": "Atomic counter update",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 23,
+      "label": "Random number generation",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 24,
+      "label": "System search path mode configuration",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 25,
+      "label": "System directory query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 26,
+      "label": "Temporary directory query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 27,
+      "label": "Temporary path query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 28,
+      "label": "Current working directory query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 29,
+      "label": "User name query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 30,
+      "label": "Host name query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 31,
+      "label": "Operating system version query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 32,
+      "label": "System architecture query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 33,
+      "label": "Locale query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 34,
+      "label": "Environment variable query",
+      "category": "system",
+      "fallback": false
+    },
+    {
+      "ordinal": 35,
+      "label": "Command-line string query",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 36,
+      "label": "Drive enumeration",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 37,
+      "label": "Volume information query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 38,
+      "label": "Disk space query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 39,
+      "label": "Window handle query",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 40,
+      "label": "Window title query",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 41,
+      "label": "Process enumeration",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 42,
+      "label": "Service enumeration",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 43,
+      "label": "Registry configuration query",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 44,
+      "label": "Access token query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 45,
+      "label": "Debugger status query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 46,
+      "label": "File opening",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 47,
+      "label": "File creation",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 48,
+      "label": "File reading",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 49,
+      "label": "File writing",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 50,
+      "label": "File append",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 51,
+      "label": "File position adjustment",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 52,
+      "label": "Physical disk device opening",
+      "category": "device",
+      "fallback": false
+    },
+    {
+      "ordinal": 53,
+      "label": "Physical disk device reading",
+      "category": "device",
+      "fallback": false
+    },
+    {
+      "ordinal": 54,
+      "label": "Physical disk device writing",
+      "category": "device",
+      "fallback": false
+    },
+    {
+      "ordinal": 55,
+      "label": "System directory file opening",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 56,
+      "label": "System directory file reading",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 57,
+      "label": "Temporary directory file writing",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 58,
+      "label": "Executable file opening",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 59,
+      "label": "Executable file reading",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 60,
+      "label": "Library file opening",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 61,
+      "label": "Library file reading",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 62,
+      "label": "File copying",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 63,
+      "label": "File moving or renaming",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 64,
+      "label": "File deletion",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 65,
+      "label": "File size query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 66,
+      "label": "File attribute query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 67,
+      "label": "File attribute modification",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 68,
+      "label": "File timestamp query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 69,
+      "label": "File timestamp modification",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 70,
+      "label": "File version information query",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 71,
+      "label": "Directory creation",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 72,
+      "label": "Directory deletion",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 73,
+      "label": "Directory enumeration start",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 74,
+      "label": "Directory enumeration continuation",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 75,
+      "label": "Temporary file creation",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 76,
+      "label": "Executable file writing to disk",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 77,
+      "label": "Configuration file reading",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 78,
+      "label": "Configuration file writing",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 79,
+      "label": "Registry key opening",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 80,
+      "label": "Registry key creation",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 81,
+      "label": "Registry key enumeration",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 82,
+      "label": "Registry value query",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 83,
+      "label": "Registry value writing",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 84,
+      "label": "Registry value deletion",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 85,
+      "label": "Registry key deletion",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 86,
+      "label": "Registry handle closing",
+      "category": "registry",
+      "fallback": false
+    },
+    {
+      "ordinal": 87,
+      "label": "Child process creation",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 88,
+      "label": "Shell command execution",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 89,
+      "label": "Current process opening",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 90,
+      "label": "Other process opening",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 91,
+      "label": "Process information query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 92,
+      "label": "Process termination request",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 93,
+      "label": "Thread creation",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 94,
+      "label": "Worker thread creation",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 95,
+      "label": "Thread sleep",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 96,
+      "label": "Thread suspension",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 97,
+      "label": "Thread resumption",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 98,
+      "label": "Thread synchronization wait",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 99,
+      "label": "Generic handle closing",
+      "category": "resource",
+      "fallback": false
+    },
+    {
+      "ordinal": 100,
+      "label": "Interprocess handle duplication",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 101,
+      "label": "Mutex creation or opening",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 102,
+      "label": "Event object creation or opening",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 103,
+      "label": "Pipe creation or connection",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 104,
+      "label": "Heap memory allocation",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 105,
+      "label": "Heap memory release",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 106,
+      "label": "Virtual memory allocation",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 107,
+      "label": "Virtual memory release",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 108,
+      "label": "Memory protection modification",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 109,
+      "label": "Memory content reading",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 110,
+      "label": "Memory content writing",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 111,
+      "label": "Remote process memory writing",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 112,
+      "label": "Remote thread creation",
+      "category": "thread",
+      "fallback": false
+    },
+    {
+      "ordinal": 113,
+      "label": "Memory copying",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 114,
+      "label": "Memory zeroing",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 115,
+      "label": "Dynamic code region creation",
+      "category": "memory",
+      "fallback": false
+    },
+    {
+      "ordinal": 116,
+      "label": "Network library initialization",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 117,
+      "label": "DNS or hostname resolution",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 118,
+      "label": "Socket creation",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 119,
+      "label": "Network connection establishment",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 120,
+      "label": "Network listener startup",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 121,
+      "label": "Network connection acceptance",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 122,
+      "label": "Network data sending",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 123,
+      "label": "Network data receiving",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 124,
+      "label": "HTTP session initialization",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 125,
+      "label": "HTTP request opening",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 126,
+      "label": "HTTP request sending",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 127,
+      "label": "URL resource opening",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 128,
+      "label": "Network connectivity check",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 129,
+      "label": "Remote content reading",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 130,
+      "label": "Network handle closing",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 131,
+      "label": "Proxy configuration query",
+      "category": "network",
+      "fallback": false
+    },
+    {
+      "ordinal": 132,
+      "label": "Service Control Manager opening",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 133,
+      "label": "Service opening",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 134,
+      "label": "Service creation",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 135,
+      "label": "Service configuration query",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 136,
+      "label": "Service configuration modification",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 137,
+      "label": "Service startup",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 138,
+      "label": "Service stop request",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 139,
+      "label": "Service control request",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 140,
+      "label": "Service deletion",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 141,
+      "label": "Service status query",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 142,
+      "label": "Service status update",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 143,
+      "label": "Service handler registration",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 144,
+      "label": "Service control dispatcher registration",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 145,
+      "label": "Service handle closing",
+      "category": "service",
+      "fallback": false
+    },
+    {
+      "ordinal": 146,
+      "label": "Focused window query",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 147,
+      "label": "Keyboard state query",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 148,
+      "label": "Keyboard hook registration",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 149,
+      "label": "Window message hook registration",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 150,
+      "label": "Mouse state query",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 151,
+      "label": "Clipboard opening",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 152,
+      "label": "Clipboard content reading",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 153,
+      "label": "Clipboard content writing",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 154,
+      "label": "Screen dimensions query",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 155,
+      "label": "Screen capture",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 156,
+      "label": "Message loop retrieval",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 157,
+      "label": "Icon loading",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 158,
+      "label": "Cursor loading",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 159,
+      "label": "Dialog or window creation",
+      "category": "ui_input",
+      "fallback": false
+    },
+    {
+      "ordinal": 160,
+      "label": "Hash context creation",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 161,
+      "label": "Hash data update",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 162,
+      "label": "Hash result retrieval",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 163,
+      "label": "Cryptographic context acquisition",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 164,
+      "label": "Cryptographic key generation or import",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 165,
+      "label": "Data encryption",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 166,
+      "label": "Data decryption",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 167,
+      "label": "Encoding conversion",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 168,
+      "label": "Compression",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 169,
+      "label": "Decompression",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 170,
+      "label": "String comparison",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 171,
+      "label": "String conversion",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 172,
+      "label": "Buffer formatting",
+      "category": "crypto",
+      "fallback": false
+    },
+    {
+      "ordinal": 173,
+      "label": "Access token opening",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 174,
+      "label": "Privilege adjustment request",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 175,
+      "label": "Security descriptor query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 176,
+      "label": "Security descriptor modification",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 177,
+      "label": "Firewall configuration query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 178,
+      "label": "Firewall configuration modification",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 179,
+      "label": "System policy query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 180,
+      "label": "System policy modification",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 181,
+      "label": "Log file opening",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 182,
+      "label": "Log file writing",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 183,
+      "label": "Log file deletion or clearing",
+      "category": "file",
+      "fallback": false
+    },
+    {
+      "ordinal": 184,
+      "label": "Recovery configuration query",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 185,
+      "label": "Recovery configuration modification",
+      "category": "process",
+      "fallback": false
+    },
+    {
+      "ordinal": 186,
+      "label": "No identifiable functional intent",
+      "category": "abstention",
+      "fallback": true
+    },
+    {
+      "ordinal": 187,
+      "label": "Insufficient evidence to determine intent",
+      "category": "abstention",
+      "fallback": true
+    }
+  ]
+}
